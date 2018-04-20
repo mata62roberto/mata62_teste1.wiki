@@ -42,15 +42,11 @@ Modelos de processo de software sao as representacoes abstratas desses processos
 
 
 
-Qualidade de software siginifica atendimento a demanda do usuario e implica que o software deve ser confiavel, utilizavel e ter 
-
-capacidade de ser mantido.
+Qualidade de software siginifica atendimento a demanda do usuario e implica que o software deve ser confiavel, utilizavel e ter capacidade de ser mantido.
 
 
 
-Teste de software significa o teste dos componentes e metodos do software, teste dos componentes relacionados e teste do sistema
-
-completo.
+Teste de software significa o teste dos componentes e metodos do software, teste dos componentes relacionados e teste do sistema completo.
 
 
 
@@ -58,21 +54,15 @@ Evolucao de software representa um processo interativo e integrado do sistema qu
 
 
 
-Seguranca de software significa desenvolver e manter um software que pode resistir a outros sistemas cujo objetivo e danificar
-
-seus dados e/ou seus componentes.
+Seguranca de software significa desenvolver e manter um software que pode resistir a outros sistemas cujo objetivo e danificar seus dados e/ou seus componentes.
 
 
 
-Reuso de software significa desenvolvimento de novos sistemas utilizando conhecimento e codigo utilizado em outro software, com a 
-
-vantagem de reduzir custos, maior velocidade de desenvolvimento e menor risco.
+Reuso de software significa desenvolvimento de novos sistemas utilizando conhecimento e codigo utilizado em outro software, com a vantagem de reduzir custos, maior velocidade de desenvolvimento e menor risco.
 
 
 
-Administracao de software significa controlar um produto que e intangivel, controlando seus custos, identificando seus riscos de 
-
-falhas, tomando acoes preventivas e entregando produto final ao usuario.
+Administracao de software significa controlar um produto que e intangivel, controlando seus custos, identificando seus riscos de falhas, tomando acoes preventivas e entregando produto final ao usuario.
 
 
 
@@ -96,15 +86,11 @@ Modelos de processo de software sao as representacoes criadas para melhor entend
 
 
 
-Qualidade de software representa uma camada da estrutura do processo de fabricacao do software adicionada as camadas basicas de
-
-comunicacao, planejamento, modelagem, construcao e entrega do produto e que visa garantir a sua adequacao as demandas do usuario.
+Qualidade de software representa uma camada da estrutura do processo de fabricacao do software adicionada as camadas basicas de comunicacao, planejamento, modelagem, construcao e entrega do produto e que visa garantir a sua adequacao as demandas do usuario.
 
 
 
-Teste de software representa uma etapa do processo de construcao do software, vindo entre as etapas de modelagem e suporte, visando 
-
-assegurar a qualidade do produto.
+Teste de software representa uma etapa do processo de construcao do software, vindo entre as etapas de modelagem e suporte, visando assegurar a qualidade do produto.
 
 
 
@@ -112,21 +98,15 @@ Evolucao de software representa um modelo de contrucao de software que produz um
 
 
 
-Seguranca de software significa a aplicacao de metodos na construcao de softwares que atendem sistemas criticos, como, por exemplo, 
-
-sistemas de aviacao e sistemas medicos.
+Seguranca de software significa a aplicacao de metodos na construcao de softwares que atendem sistemas criticos, como, por exemplo, sistemas de aviacao e sistemas medicos.
 
 
 
-Reuso de software define os criterios de trabalho para o reuso do codigo, incluindo seus componentes e estabelece os mecanismos
-
-para a obtencao desses componentes.
+Reuso de software define os criterios de trabalho para o reuso do codigo, incluindo seus componentes e estabelece os mecanismos para a obtencao desses componentes.
 
 
 
-Administracao de software significa o processo de comunicacao, planejamento, modelagem, construcao e entrega do produto atraves de
-
-um numero de etapas interativas.
+Administracao de software significa o processo de comunicacao, planejamento, modelagem, construcao e entrega do produto atraves de um numero de etapas interativas.
 
 
 
@@ -142,9 +122,7 @@ ES e a aplicacao dos metodos de engenharia ao software.
 
 
 
-Processo de software e o ciclo de construcao do software que compreende as fases de analise de necessidades, especificacao, codificacao
-
-e testes modulares, integracao e teste do sistema e, por fim, entrega ao usuario e manutencao do sistema.
+Processo de software e o ciclo de construcao do software que compreende as fases de analise de necessidades, especificacao, codificação e testes modulares, integracao e teste do sistema e, por fim, entrega ao usuario e manutencao do sistema.
 
 
 
@@ -152,9 +130,7 @@ Modelos de processo de software sao as ferramentas utilizadas na elaboracao do s
 
 
 
-Qualidade de software deve atender aos requisitos de funcionalidade, confiabilidade, robustez e performance. Tambem deve ser um sistema
-
-amigavel ao usuario e permitir facil manutencao.
+Qualidade de software deve atender aos requisitos de funcionalidade, confiabilidade, robustez e performance. Tambem deve ser um sistema amigavel ao usuario e permitir facil manutencao.
 
 
 
@@ -174,7 +150,5 @@ Reuso de software e uma qualidade ligada a evolucao do software. Isto e, usamos 
 
 
 
-Administracao de software significa a relacao entre os metodos e tecnicas, metodologias e ferramentas utilizadas na construcao
-
-do software.
+Administracao de software significa a relacao entre os metodos e tecnicas, metodologias e ferramentas utilizadas na construcao do software.
 
